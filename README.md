@@ -6,6 +6,12 @@ Converted and upgraded from the original static HTML/CSS/JS version with enhance
 
 ---
 
+## 🌐 Live Demo
+
+🚀 **[View My Portfolio](https://classy-x.github.io/Portfolio/)**
+
+---
+
 ## 🚀 Tech Stack
 
 - **Framework**: [Next.js 15](https://nextjs.org/) (App Router, Static Export enabled)
