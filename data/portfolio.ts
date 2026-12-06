@@ -253,6 +253,14 @@ export const educationData: Education[] = [
 
 export const projectsData: Project[] = [
   {
+    id: "gateguard",
+    title: "GateGuard — API Proxy & Analytics",
+    description:
+      "A high-performance reverse proxy and telemetry gateway featuring SHA-256 API key validation, Redis sliding-window rate limiting, batch PostgreSQL log ingestion, and a real-time SSE Next.js dashboard.",
+    image: withBasePath("/assets/img/gateguard.png"),
+    tags: ["Next.js", "Express.js", "PostgreSQL", "Redis", "TypeScript"],
+  },
+  {
     id: "watermarking",
     title: "Invisible Watermarking",
     description:
@@ -267,14 +275,6 @@ export const projectsData: Project[] = [
       "A comprehensive fitness tracking web app that empowers users to set goals, log workouts, track calories, and monitor progress toward a healthier lifestyle.",
     image: withBasePath("/assets/img/project2.png"),
     tags: ["React", "UI/UX", "Dashboard", "Health Tech"],
-  },
-  {
-    id: "portfolio",
-    title: "Personal Portfolio Website",
-    description:
-      "A responsive, modern portfolio website highlighting frontend skills, projects, and professional experience with high-performance animations and sleek typography.",
-    image: withBasePath("/assets/img/project3.png"),
-    tags: ["Next.js", "TypeScript", "Tailwind CSS"],
   },
 ];
 
